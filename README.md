@@ -22,11 +22,32 @@
 
 ---
 
+## Live Product
+
+**Website:** https://brixa.fr
+
+Brixa is a real SaaS product built for construction companies that need to classify, read, validate and organize administrative documents.
+
+---
+
 ## Overview
 
-**Brixa** is a B2B SaaS platform designed to help construction companies classify, read, validate and organize administrative documents.
+**Brixa** is a B2B SaaS platform designed to help construction companies manage administrative documents more efficiently.
 
-The product turns scattered construction paperwork into a structured document workflow:
+Construction companies handle many document types every day:
+
+- supplier invoices;
+- client invoices;
+- quotes;
+- purchase orders;
+- delivery notes;
+- worksite reports;
+- service orders;
+- certificates and insurance documents;
+- payment proposals;
+- scanned documents and mobile photos.
+
+Brixa turns that fragmented process into a structured document workflow:
 
 ```text
 Upload
@@ -44,54 +65,51 @@ Human validation when needed
 Organized document library
 ```
 
-Brixa is not only a document classifier. It is a workflow product built around real construction administration needs.
+The goal is not only to classify files, but to create a usable business workflow for real construction companies.
+
+---
+
+## Why Brixa Exists
+
+Administrative work in construction companies creates real friction:
+
+- documents are difficult to find;
+- scanned files are not searchable;
+- supplier documents are mixed with client documents;
+- certificates and insurance documents are hard to track;
+- accounting teams often ask for missing documents;
+- manual classification is slow and error-prone;
+- worksite documents are spread across several folders or tools.
+
+Brixa was built to reduce that friction by combining OCR, applied AI, business-specific classification logic and human validation.
 
 ---
 
 ## Product Screenshots
 
-### Landing Page
+### 1. Landing Page
 
 ![Brixa landing page](./assets/screenshots/01-landing-page.png)
 
-### Upload Dashboard
+### 2. Upload Dashboard
 
 ![Brixa upload dashboard](./assets/screenshots/02-upload-dashboard.png)
 
-### Human Review Workflow
+### 3. Human Review Workflow
 
 ![Brixa review workflow](./assets/screenshots/03-review-screen.png)
 
-### Document Library
+### 4. Document Library
 
 ![Brixa document library](./assets/screenshots/04-documents-library.png)
 
-### Mobile View
+### 5. Mobile View
 
 ![Brixa mobile view](./assets/screenshots/05-mobile-view.png)
 
-### Company Settings
+### 6. Company Settings
 
 ![Brixa company settings](./assets/screenshots/06-company-settings.png)
-
----
-
-## What Brixa Automates
-
-Construction companies handle many document types every day:
-
-- supplier invoices;
-- client invoices;
-- quotes;
-- purchase orders;
-- delivery notes;
-- worksite reports;
-- service orders;
-- certificates and insurance documents;
-- payment proposals;
-- scanned documents and mobile photos.
-
-Brixa helps reduce administrative friction by combining OCR, applied AI, business-specific rules and human validation.
 
 ---
 
@@ -122,10 +140,10 @@ I designed and developed the technical side of Brixa end to end:
 - Stripe webhook flow;
 - trial and subscription access logic;
 - Render deployment and production configuration;
-- robots.txt / sitemap.xml / Search Console setup;
+- robots.txt / sitemap.xml / Google Search Console setup;
 - manual QA and field-test iteration with a construction-domain expert.
 
-Brixa is part of my path as a **Python developer oriented toward AI / Machine Learning**, with the goal of evolving into a **Machine Learning Engineer** profile through real end-to-end projects.
+Brixa is part of my path as a **Python developer oriented toward AI / Machine Learning**, building end-to-end applied ML and SaaS products.
 
 ---
 
@@ -133,7 +151,7 @@ Brixa is part of my path as a **Python developer oriented toward AI / Machine Le
 
 I built Brixa as a complete product, not as a single feature or isolated notebook.
 
-The project required responsibilities that are usually spread across several roles:
+The project required responsibilities that are often spread across several roles: backend Python, document AI, full stack, product building, workflow UX, SaaS, QA/testing and technical project coordination.
 
 | Area | What I handled |
 |---|---|
@@ -144,7 +162,7 @@ The project required responsibilities that are usually spread across several rol
 | UX / Workflow Design | Review screen, validation flow, document organization, user journey |
 | SaaS Building | Free trial, subscription model, Stripe Checkout, landing page, production setup |
 | QA / Testing | Manual tests, bug fixes, expert feedback, real document validation |
-| Technical Project Lead | Technical decisions, priority organization, coordination with a construction-domain expert |
+| Technical Project Coordination | Technical decisions, priority organization, coordination with a construction-domain expert |
 
 > I designed and developed Brixa end to end: Python/FastAPI backend architecture, document AI pipeline, OCR, business workflow, SaaS deployment, Stripe integration, field testing and iteration with a construction-domain expert.
 
@@ -429,7 +447,7 @@ What this project demonstrates:
 - ability to build a complete technical foundation for a SaaS product;
 - ability to handle ambiguity and ship progressively.
 
-The full source code is private, but the architecture, product logic, screenshots and demo can be reviewed publicly.
+The full source code is private, but the architecture, product logic and screenshots can be reviewed publicly.
 
 ---
 
@@ -518,6 +536,63 @@ Smaller early projects include:
 - ML Pipeline for Fruit Classification.
 
 These are simpler learning projects and are not positioned as main portfolio projects, but they show progression before larger applied projects.
+
+---
+
+## Why This Project Matters
+
+Brixa demonstrates more than basic coding ability.
+
+It combines:
+
+- real business problem analysis;
+- applied AI / ML thinking;
+- backend engineering;
+- frontend development;
+- document processing;
+- OCR;
+- security;
+- SaaS architecture;
+- product design;
+- deployment;
+- Stripe subscription flow;
+- user feedback and iteration.
+
+The goal is to build useful AI products that solve real operational problems.
+
+---
+
+## Public Repository Structure
+
+```text
+brixa-public-showcase/
+  README.md
+  NOTICE.md
+  assets/
+    screenshots/
+      01-landing-page.png
+      02-upload-dashboard.png
+      03-review-screen.png
+      04-documents-library.png
+      05-mobile-view.png
+      06-company-settings.png
+    architecture/
+      architecture-diagram.svg
+    demo/
+      .gitkeep
+```
+
+This public repository should not contain:
+
+- production source code;
+- API keys;
+- Stripe keys;
+- database URLs;
+- Render secrets;
+- internal business rules;
+- private customer data;
+- real uploaded documents;
+- sensitive implementation details.
 
 ---
 
