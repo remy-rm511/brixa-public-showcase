@@ -1,40 +1,79 @@
-# Brixa — AI-Assisted Document Management SaaS for Construction Companies
+# Brixa — AI Document Intelligence SaaS for Construction Companies
+
+AI-assisted document intelligence SaaS for construction companies.
+
+OCR · Hybrid ML pipeline · Business rules · Entity-based routing · Human validation · SaaS architecture · Stripe subscription flow
 
 <p align="center">
-  <strong>AI-assisted document management for construction companies.</strong><br>
-  OCR · Hybrid ML pipeline · Business rules · Human validation · SaaS architecture · Stripe subscription flow
+  <img alt="Source Code" src="https://img.shields.io/badge/source-private-red">
+  <img alt="Status" src="https://img.shields.io/badge/status-pre--commercial%20validation-orange">
+  <img alt="Python" src="https://img.shields.io/badge/backend-Python%20%2F%20FastAPI-blue">
+  <img alt="AI" src="https://img.shields.io/badge/AI-OCR%20%2B%20Document%20Classification-green">
+  <img alt="SaaS" src="https://img.shields.io/badge/product-B2B%20SaaS-purple">
 </p>
-
-<p align="center">
-  <img alt="Source code status" src="https://img.shields.io/badge/source%20code-private-red">
-  <img alt="Project status" src="https://img.shields.io/badge/status-V1%20production--ready-blue">
-  <img alt="Built with Python" src="https://img.shields.io/badge/Python-FastAPI-green">
-  <img alt="AI ML" src="https://img.shields.io/badge/AI%20%2F%20ML-Hybrid%20Document%20Intelligence-purple">
-  <img alt="SaaS" src="https://img.shields.io/badge/SaaS-Stripe%20%2B%20Auth%20%2B%20PostgreSQL-orange">
-</p>
-
-<p align="center">
-  <a href="https://brixa.fr"><strong>Live website</strong></a>
-</p>
-
-> **Private-source project.**  
-> This repository is a public showcase. The production source code, business logic, classification rules, model pipeline, infrastructure secrets and sensitive implementation details are not public.
 
 ---
 
 ## Live Product
 
-**Website:** https://brixa.fr
+Website: [https://brixa.fr](https://brixa.fr)
 
-Brixa is a real SaaS product built for construction companies that need to classify, read, validate and organize administrative documents.
+---
+
+## Repository Notice
+
+This repository is a **public showcase**.
+
+The production source code, business logic, classification rules, model pipeline, infrastructure secrets, endpoints, prompts, test documents and sensitive implementation details are **not public**.
+
+This repository is intended for:
+
+- project presentation;
+- portfolio use;
+- recruiter review;
+- product communication;
+- technical overview.
+
+No API keys, database URLs, Stripe secrets, customer files, uploaded documents or production credentials are included in this public repository.
 
 ---
 
 ## Overview
 
-**Brixa** is a B2B SaaS platform designed to help construction companies manage administrative documents more efficiently.
+Brixa is a vertical **Document AI SaaS for construction companies**.
 
-Construction companies handle many document types every day:
+It is designed to help small and medium construction companies recover, read, classify, organize, route and validate administrative, accounting, HR, worksite, public tender, compliance and vehicle fleet documents.
+
+The product has evolved from a simple construction document classifier into a broader **construction document assistant**.
+
+The goal is not only to recognize a document type.  
+The goal is to create a usable workflow around real construction company operations:
+
+```text
+Document intake
+  ↓
+OCR / text extraction
+  ↓
+Hybrid document classification
+  ↓
+Business field extraction
+  ↓
+Entity-based routing
+  ↓
+Human validation when needed
+  ↓
+Organized business records
+  ↓
+Future alerts, checks and automation
+```
+
+Brixa automates what is reliable and keeps human validation where uncertainty matters.
+
+---
+
+## Why Brixa Exists
+
+Construction companies handle many documents every day:
 
 - supplier invoices;
 - client invoices;
@@ -43,45 +82,510 @@ Construction companies handle many document types every day:
 - delivery notes;
 - worksite reports;
 - service orders;
+- public tender documents;
 - certificates and insurance documents;
-- payment proposals;
+- employee documents;
+- vehicle fleet documents;
+- bank documents;
+- waste tracking documents;
 - scanned documents and mobile photos.
 
-Brixa turns that fragmented process into a structured document workflow:
-
-```text
-Upload
-  ↓
-OCR / text extraction
-  ↓
-Document classification
-  ↓
-Business field extraction
-  ↓
-Automatic routing
-  ↓
-Human validation when needed
-  ↓
-Organized document library
-```
-
-The goal is not only to classify files, but to create a usable business workflow for real construction companies.
-
----
-
-## Why Brixa Exists
-
-Administrative work in construction companies creates real friction:
+This creates operational friction:
 
 - documents are difficult to find;
 - scanned files are not searchable;
-- supplier documents are mixed with client documents;
+- supplier, client and worksite documents are mixed together;
 - certificates and insurance documents are hard to track;
 - accounting teams often ask for missing documents;
+- tender application files require many supporting documents;
 - manual classification is slow and error-prone;
-- worksite documents are spread across several folders or tools.
+- important deadlines can be missed.
 
-Brixa was built to reduce that friction by combining OCR, applied AI, business-specific classification logic and human validation.
+Brixa was built to reduce this friction by combining OCR, document classification, construction-specific business rules, field extraction, entity-based organization and human validation.
+
+---
+
+## What Brixa Does
+
+Brixa helps construction companies:
+
+- upload PDFs, scans, images and mobile photos;
+- extract text with OCR or native PDF parsing;
+- classify documents into construction-specific document categories;
+- extract useful business fields;
+- detect relevant entities such as worksites, clients, suppliers, subcontractors, employees and vehicles;
+- route documents into the right business context;
+- send uncertain documents to a human review workflow;
+- organize documents into a searchable document library;
+- prepare future compliance alerts, tender checks and financial matching workflows.
+
+The product is built around a practical principle:
+
+> A document exists once, but it can appear in several business records through extracted metadata.
+
+Examples:
+
+- a supplier invoice can be linked to a supplier and a worksite;
+- a timesheet can be linked to an employee and a worksite;
+- a vehicle loan agreement can be linked to an employee and a vehicle;
+- an insurance certificate or authorization can feed future compliance alerts.
+
+---
+
+## Current Capabilities
+
+Brixa is currently in an **advanced pre-commercial validation stage**.
+
+Implemented foundations include:
+
+- SaaS landing page;
+- signup / login;
+- email verification;
+- company workspace;
+- secure document upload;
+- upload of PDFs, scans, images and mobile photos;
+- OCR for native PDFs, scanned PDFs and images;
+- hybrid document classification pipeline;
+- approximately 50 construction-specific document classes;
+- business field extraction;
+- entity normalization;
+- initial entity-based document routing;
+- human validation workflow;
+- document review screen;
+- document library;
+- filtered and grouped document deletion;
+- responsive desktop / mobile interface;
+- protected routes;
+- admin dashboard;
+- blog / admin content system;
+- Stripe Checkout integration;
+- Stripe webhook flow;
+- trial and subscription access logic;
+- Render deployment;
+- Google Search Console setup;
+- `robots.txt` and `sitemap.xml`;
+- field testing and iteration with a construction-domain expert.
+
+Some modules are implemented as foundations, while others are part of the next product roadmap.  
+The public repository intentionally does not expose the private implementation details.
+
+---
+
+## Document Intelligence Pipeline
+
+Brixa uses a hybrid document intelligence approach:
+
+```text
+OCR / text extraction
+  +
+ML-oriented classification
+  +
+weighted business rules
+  +
+anti-confusion logic
+  +
+business field extraction
+  +
+entity normalization
+  +
+entity-based routing
+  +
+human validation
+```
+
+This hybrid approach matters because real construction documents are messy.
+
+A pure ML model is not enough because documents can have:
+
+- inconsistent layouts;
+- scanned pages;
+- mobile photos;
+- OCR noise;
+- missing fields;
+- ambiguous wording;
+- business-specific exceptions.
+
+A pure rule-based system is also too rigid because real document variety is high.
+
+Brixa combines both approaches:
+
+- OCR extracts raw text from PDFs, scans and images;
+- the ML-oriented pipeline predicts document families;
+- business rules handle construction-specific cases;
+- anti-confusion rules help separate similar document types;
+- field extraction identifies useful metadata;
+- entity normalization links documents to the right business records;
+- confidence routing decides what can be processed automatically and what needs review;
+- human validation keeps the workflow reliable.
+
+Examples of difficult document distinctions:
+
+- invoice vs credit note;
+- invoice vs payment reminder;
+- payment reminder client vs payment reminder supplier;
+- BPU vs DQE vs DPGF;
+- CCTP vs CCAP;
+- PPSPS vs prevention plan;
+- RIB / IBAN vs bank statement;
+- payslip vs sick leave document;
+- vehicle registration document vs vehicle inspection document;
+- reception report vs testing / compliance report.
+
+Brixa is designed to handle these cases progressively through field tests, expert feedback and business-rule iterations.
+
+---
+
+## Supported Document Families
+
+Brixa now covers approximately **50 construction-specific document classes**.
+
+The classes are grouped into business families.
+
+### Accounting / Commercial
+
+- supplier invoice;
+- client invoice;
+- supplier credit note;
+- client credit note;
+- quote;
+- purchase order;
+- delivery note;
+- progress payment statement;
+- work situation;
+- payment proposal;
+- supplier invoice reminder;
+- client invoice reminder;
+- bank statement;
+- RIB / IBAN;
+- expense report;
+- contribution / due payment notice.
+
+### Public Tenders / Contracts
+
+- DPGF;
+- BPU;
+- DQE;
+- CCTP;
+- CCAP;
+- act of engagement;
+- DC4 subcontracting declaration;
+- technical memorandum;
+- contract;
+- amendment.
+
+### Worksite / Execution / Reception
+
+- service order;
+- worksite report;
+- worksite plan / PIC;
+- DICT / DT;
+- reception report;
+- reserve lifting report;
+- DGD;
+- testing / compliance report;
+- control office report.
+
+### Safety / Compliance / Regulatory
+
+- PPSPS;
+- prevention plan;
+- safety data sheet;
+- waste tracking document;
+- asbestos / lead diagnostic;
+- certificate / attestation;
+- Kbis;
+- insurance document;
+- regulatory compliance document.
+
+### HR
+
+- payslip;
+- DPAE;
+- sick leave;
+- medical visit notice;
+- labor timesheet;
+- employee authorization / certification.
+
+### Vehicle Fleet
+
+- vehicle registration certificate;
+- vehicle inspection document;
+- vehicle loan / assignment agreement.
+
+This extension was built progressively with construction-domain feedback and tested through real document confusions.
+
+---
+
+## Business Field Extraction
+
+Brixa extracts useful fields depending on the document type.
+
+Examples of extracted fields include:
+
+- amount;
+- date;
+- document number;
+- SIRET / SIREN;
+- IBAN / BIC;
+- contract reference;
+- worksite name;
+- client;
+- supplier;
+- subcontractor;
+- employee;
+- vehicle;
+- vehicle registration number;
+- expiration date;
+- hiring date;
+- sick leave end date;
+- vehicle inspection date;
+- validity limit;
+- subcontracted amount;
+- compliant / non-compliant status.
+
+The interface intentionally shows only the fields needed for immediate validation.
+
+The backend can preserve richer metadata to prepare future modules such as:
+
+- tender application checks;
+- compliance alerts;
+- worksite monitoring;
+- financial matching;
+- payment reminders;
+- retention guarantee alerts.
+
+---
+
+## Entity-Based Routing
+
+Brixa is moving from a simple “classify into folders” logic toward **business entity-based document organization**.
+
+The main business records are:
+
+- worksites;
+- clients;
+- suppliers;
+- subcontractors;
+- employees;
+- vehicles;
+- company-level documents;
+- unlinked documents.
+
+The current routing layer introduces entity-based organization.  
+The next backend iteration will harden this with more dedicated entity tables, alias handling and document-entity linking.
+
+### Worksite Records
+
+Worksite documents can be grouped into:
+
+- contract documents;
+- execution documents;
+- financial documents;
+- safety and compliance documents;
+- reception and closing documents.
+
+Examples:
+
+```text
+CCTP, CCAP, DPGF, BPU, DQE, DC4
+  → contract documents
+
+Service orders, worksite reports, worksite plans, DICT / DT
+  → execution documents
+
+Invoices, quotes, progress statements, purchase orders
+  → financial documents
+
+PPSPS, safety data sheets, waste tracking, diagnostics, compliance reports
+  → safety and compliance
+
+Reception reports, reserve lifting reports, DGD
+  → reception and closing
+```
+
+### Client Records
+
+Client records can group:
+
+- identity documents;
+- commercial documents;
+- invoices;
+- reminders;
+- worksite-related documents.
+
+### Supplier Records
+
+Supplier records can group:
+
+- identity documents;
+- commercial documents;
+- invoices;
+- credit notes;
+- reminders;
+- RIB / IBAN.
+
+### Subcontractor Records
+
+Subcontractor records can group:
+
+- identity documents;
+- compliance documents;
+- contracts;
+- DC4;
+- insurance certificates;
+- payment documents;
+- reminders.
+
+### Employee Records
+
+Employee records can group:
+
+- administrative documents;
+- field documents;
+- health documents;
+- timesheets;
+- authorizations and certifications.
+
+### Vehicle Records
+
+Vehicle records can group:
+
+- vehicle registration certificate;
+- vehicle inspection document;
+- vehicle loan or assignment agreement;
+- insurance documents.
+
+### Company Records
+
+Company-level documents include:
+
+- own Kbis;
+- company RIB;
+- bank statements;
+- insurance documents;
+- certificates;
+- contribution notices;
+- regulatory documents.
+
+This structure prepares future Gmail / Outlook, Drive, OneDrive and compliance modules.
+
+---
+
+## Human Validation Workflow
+
+Brixa does not try to make every decision fully automatic.
+
+The workflow keeps human validation when:
+
+- the OCR quality is low;
+- the classification confidence is uncertain;
+- several document types are plausible;
+- business fields are missing;
+- extracted amounts or dates look inconsistent;
+- the document is sensitive;
+- routing to a client, supplier, worksite, employee or vehicle needs confirmation.
+
+This is important because administrative construction documents can have accounting, legal, HR and compliance consequences.
+
+The goal is not blind automation.
+
+The goal is:
+
+> automate the obvious, review the uncertain, and keep the final workflow trustworthy.
+
+---
+
+## Technical Architecture
+
+This public repository does not include the production code, but the product architecture is organized around the following components.
+
+```text
+frontend/
+  landing page
+  signup / login
+  email verification
+  upload dashboard
+  review workflow
+  document library
+  company settings
+  admin dashboard
+  legal pages
+  contact page
+
+backend/
+  FastAPI application
+  authentication
+  company workspace logic
+  secure upload routes
+  file preview routes
+  OCR pipeline
+  document classification pipeline
+  business rules
+  anti-confusion logic
+  extraction pipeline
+  entity normalization
+  entity-based routing
+  document validation workflow
+  Stripe Checkout routes
+  Stripe webhook handling
+  admin routes
+  deployment configuration
+```
+
+### Backend
+
+- Python;
+- FastAPI;
+- SQLAlchemy;
+- PostgreSQL;
+- JWT authentication;
+- HTTP-only cookies;
+- protected API routes;
+- company-level access isolation;
+- Stripe Checkout;
+- Stripe webhook handling.
+
+### Frontend
+
+- HTML;
+- CSS;
+- JavaScript;
+- responsive SaaS dashboard;
+- upload workflow;
+- review workflow;
+- document library;
+- settings page;
+- landing page;
+- legal pages;
+- contact page;
+- admin dashboard.
+
+### OCR / Document Processing
+
+- PyMuPDF for native PDF text extraction;
+- Tesseract / pytesseract for scanned PDFs and images;
+- Pillow for image preprocessing;
+- OCR status handling;
+- fallback states when OCR fails;
+- document field extraction;
+- entity normalization.
+
+### SaaS / Production
+
+- Render deployment;
+- environment variables;
+- production secrets outside the codebase;
+- CORS configuration;
+- secure file access;
+- upload size limits;
+- allowed file extensions;
+- email confirmation;
+- Stripe Checkout;
+- Stripe webhook endpoint;
+- trial / subscription access logic;
+- Google Search Console;
+- `robots.txt`;
+- `sitemap.xml`.
 
 ---
 
@@ -89,74 +593,72 @@ Brixa was built to reduce that friction by combining OCR, applied AI, business-s
 
 ### 1. Landing Page
 
-![Brixa landing page](./assets/screenshots/01-landing-page.png)
+![Brixa landing page](assets/screenshots/01-landing-page.png)
 
 ### 2. Upload Dashboard
 
-![Brixa upload dashboard](./assets/screenshots/02-upload-dashboard.png)
+![Brixa upload dashboard](assets/screenshots/02-upload-dashboard.png)
 
 ### 3. Human Review Workflow
 
-![Brixa review workflow](./assets/screenshots/03-review-screen.png)
+![Brixa review workflow](assets/screenshots/03-review-screen.png)
 
 ### 4. Document Library
 
-![Brixa document library](./assets/screenshots/04-documents-library.png)
+![Brixa document library](assets/screenshots/04-documents-library.png)
 
 ### 5. Mobile View
 
-![Brixa mobile view](./assets/screenshots/05-mobile-view.png)
+![Brixa mobile view](assets/screenshots/05-mobile-view.png)
 
 ### 6. Company Settings
 
-![Brixa company settings](./assets/screenshots/06-company-settings.png)
+![Brixa company settings](assets/screenshots/06-company-settings.png)
 
 ---
 
 ## What I Built
 
-I designed and developed the technical side of Brixa end to end:
+I designed and developed the technical side of Brixa end to end.
 
-- Python / FastAPI backend;
+This includes:
+
+- Python / FastAPI backend architecture;
 - REST API structure;
 - authentication and user sessions;
 - email confirmation flow;
-- company workspaces;
+- company workspace logic;
 - secure multi-file upload;
 - company-isolated file storage;
 - real PDF preview;
-- OCR pipeline for native PDFs, scanned PDFs and images;
-- document classification workflow;
-- hybrid rule-based + ML-oriented document pipeline;
+- OCR handling for PDFs, scanned documents, images and mobile photos;
+- hybrid document classification pipeline;
+- approximately 50 construction-specific document classes;
+- weighted business-rule iterations;
+- anti-confusion logic;
 - business field extraction;
 - entity normalization;
+- initial entity-based document routing;
 - human validation workflow;
 - document library;
-- responsive desktop/mobile interface;
+- filtered and grouped document deletion;
+- responsive desktop / mobile interface;
 - protected routes;
 - admin dashboard;
-- blog/admin content system;
+- blog / admin content system;
 - Stripe Checkout integration;
 - Stripe webhook flow;
 - trial and subscription access logic;
 - Render deployment and production configuration;
-- robots.txt / sitemap.xml / Google Search Console setup;
-- manual QA and field-test iteration with a construction-domain expert.
+- Google Search Console setup;
+- field testing and iteration with a construction-domain expert.
 
-Brixa is part of my path as a **Python developer oriented toward AI / Machine Learning**, building end-to-end applied ML and SaaS products.
-
----
-
-## My Role
-
-I built Brixa as a complete product, not as a single feature or isolated notebook.
-
-The project required responsibilities that are often spread across several roles: backend Python, document AI, full stack, product building, workflow UX, SaaS, QA/testing and technical project coordination.
+Brixa required responsibilities that are often spread across several roles:
 
 | Area | What I handled |
 |---|---|
 | Backend Python Development | FastAPI, REST APIs, PostgreSQL, SQLAlchemy, authentication, Stripe, deployment |
-| AI / ML-Oriented Development | OCR, document classification, extraction pipeline, business validation, hybrid rules + ML logic |
+| AI / ML-Oriented Development | OCR, classification, extraction pipeline, anti-confusion logic, business validation |
 | Full Stack Development | Frontend interface, responsive mobile UX, frontend/backend integration |
 | Product Building | V1/V2 prioritization, roadmap, feature trade-offs, product positioning |
 | UX / Workflow Design | Review screen, validation flow, document organization, user journey |
@@ -164,180 +666,16 @@ The project required responsibilities that are often spread across several roles
 | QA / Testing | Manual tests, bug fixes, expert feedback, real document validation |
 | Technical Project Coordination | Technical decisions, priority organization, coordination with a construction-domain expert |
 
-> I designed and developed Brixa end to end: Python/FastAPI backend architecture, document AI pipeline, OCR, business workflow, SaaS deployment, Stripe integration, field testing and iteration with a construction-domain expert.
-
-This is what makes the project meaningful: it is not only a coded feature or a standalone ML model. It is a complete SaaS product combining technical, product and business constraints.
-
----
-
-## Key Technical Highlights
-
-- OCR for native PDFs, scanned PDFs and images.
-- Hybrid document classification: ML-oriented pipeline + business rules.
-- Human-in-the-loop validation for uncertain or sensitive documents.
-- Entity normalization for clients, suppliers and worksites.
-- Company-level document isolation.
-- Secure file upload and preview.
-- Authentication and protected routes.
-- Stripe Checkout and webhook integration.
-- Trial and subscription access logic.
-- Production deployment on Render.
-- Google Search Console, robots.txt and sitemap.xml setup.
+This is what makes the project meaningful: it is not only a coded feature or a standalone ML model.  
+It is a complete SaaS product combining technical, product and business constraints.
 
 ---
 
-## Hybrid AI / ML Approach
+## Product Status
 
-Brixa uses a **hybrid document intelligence approach**:
+Brixa is now in an **advanced pre-commercial validation stage**.
 
-```text
-OCR
-  + ML-oriented classification pipeline
-  + business rules
-  + entity normalization
-  + confidence-based routing
-  + human validation
-```
-
-This hybrid approach matters because real business documents are messy.
-
-A pure ML model is not enough: real documents contain inconsistent layouts, incomplete fields, scanned images, OCR noise and business-specific exceptions.
-
-A pure rule-based system is too rigid: it cannot adapt well to document variety.
-
-Brixa combines both approaches:
-
-- **OCR** extracts raw text from PDFs, scans and images;
-- **ML-oriented classification** predicts document types;
-- **business rules** apply construction-specific logic;
-- **entity normalization** merges similar company names;
-- **confidence routing** decides what can be classified automatically and what needs review;
-- **human validation** keeps the workflow reliable.
-
----
-
-## Technical Architecture
-
-![Brixa architecture diagram](./assets/architecture/architecture-diagram.svg)
-
-```text
-frontend/
-  index.html
-  landing.html
-  login.html
-  signup.html
-  verify-email.html
-  admin.html
-  contact.html
-  legal/
-
-src/
-  api.py
-  auth/
-  upload/
-  ocr/
-  storage/
-  admin/
-  document_pipeline.py
-  extraction.py
-  business_rules.py
-  entity_normalization.py
-  stripe_routes.py
-```
-
-### Backend
-
-- Python
-- FastAPI
-- SQLAlchemy
-- PostgreSQL
-- JWT authentication
-- HTTP-only cookies
-- protected API routes
-- company-level access isolation
-- Stripe Checkout and webhook handling
-
-### Frontend
-
-- HTML
-- CSS
-- JavaScript
-- responsive SaaS dashboard
-- upload workflow
-- review workflow
-- document library
-- settings page
-- landing page
-- legal pages
-- contact page
-- admin dashboard
-
-### OCR / Document Processing
-
-- PyMuPDF for native PDF text extraction
-- Tesseract / pytesseract for scanned PDFs and images
-- Pillow for image preprocessing
-- OCR status handling
-- fallback states when OCR fails
-- document field extraction
-- entity normalization
-
-### SaaS / Production
-
-- Render deployment
-- environment variables
-- production secrets outside the codebase
-- CORS configuration
-- secure file access
-- Stripe Checkout
-- Stripe webhook endpoint
-- trial / subscription access logic
-- Google Search Console, robots.txt and sitemap.xml
-
----
-
-## Product Workflow
-
-1. The user uploads documents.
-2. Brixa extracts text using OCR or native PDF text extraction.
-3. The system predicts the document type.
-4. Business rules and extraction logic identify useful fields.
-5. The document is either ready to classify or sent to human review.
-6. The user validates or corrects important fields.
-7. The document becomes searchable and organized by client, supplier, worksite or certificate.
-
-> Automate what is reliable, but keep human validation when the document is sensitive or uncertain.
-
----
-
-## Security and SaaS Foundations
-
-Brixa includes several production-oriented foundations:
-
-- user authentication;
-- HTTP-only session cookie;
-- company workspaces;
-- document isolation by company;
-- protected upload routes;
-- protected file preview routes;
-- upload size limits;
-- allowed file extensions;
-- environment-based secrets;
-- private source code repository;
-- Stripe variables stored outside the codebase;
-- admin access control;
-- email confirmation;
-- deployment configuration separated from business logic.
-
-No API keys, database URLs, Stripe secrets or production credentials are included in this public repository.
-
----
-
-## Current Status
-
-Brixa is currently in a **V1 production-ready / pre-commercial validation stage**.
-
-Implemented foundations:
+### Implemented Foundations
 
 - SaaS landing page;
 - authentication;
@@ -347,78 +685,220 @@ Implemented foundations:
 - secure file storage;
 - real PDF preview;
 - OCR for images and scanned documents;
-- document classification pipeline;
+- hybrid document classification pipeline;
+- approximately 50 construction-specific document classes;
+- business field extraction;
 - review workflow;
 - document validation;
 - document library;
 - entity normalization;
-- delete document feature;
+- initial entity-based routing;
+- grouped / filtered deletion;
 - admin dashboard;
-- blog/admin content system;
+- blog / admin content system;
 - legal pages;
 - contact page;
 - Stripe Checkout test validation;
 - Stripe webhook flow;
 - live payment readiness;
-- robots.txt and sitemap.xml.
+- Render deployment;
+- `robots.txt`;
+- `sitemap.xml`;
+- field testing with a construction-domain expert.
 
-Remaining before broader commercial launch:
+### Remaining Before Broader Commercial Launch
 
 - final live Stripe environment check;
 - final end-to-end production acceptance test;
-- public demo assets;
-- commercial outreach and field feedback.
+- email inbox connection;
+- product demo assets;
+- commercial outreach;
+- field feedback loop with construction companies.
 
 ---
 
 ## Roadmap
 
-### V1 — Document Intelligence Foundation
+### Priority 1 — Email Inbox Connection
 
-- Upload documents
-- OCR and text extraction
-- Document classification
-- Human validation
-- Document library
-- Company workspace
-- Subscription access
+This is the next critical product milestone before broader commercial launch.
 
-### V1.1 — Invoicing and Quotes Module
+Objective:
 
-- Quote generation
-- Invoice generation
-- Client records
-- Supplier records
-- Document-to-invoice workflow
-- Payment tracking
+> Users connect Gmail or Outlook / Microsoft 365, and Brixa automatically retrieves incoming attachments.
 
-### V2 — Advanced AI Assistant
+Planned features:
 
-- Search across documents
-- Document Q&A
-- Business alerts
-- Certificate expiration detection
-- Smarter document routing
-- RAG-based assistant for construction administration
+- OAuth2 Gmail / Microsoft 365;
+- PDF / image / scan attachment retrieval;
+- Gmail Pub/Sub, Microsoft Graph, or scheduled polling;
+- OCR when needed;
+- classification into construction-specific classes;
+- business field extraction;
+- worksite / contract matching when references are detected;
+- file hash-based deduplication;
+- automatic placement into “To validate” when uncertainty remains.
+
+User promise:
+
+> In the morning, the user opens Brixa and sees:  
+> “3 documents received, classified and ready to validate.”
+
+### Priority 2 — Document Validity Alerts
+
+Objective:
+
+> Turn extracted expiration dates into proactive compliance alerts.
+
+Planned features:
+
+- expiration date storage;
+- J-60, J-30 and J-7 alerts;
+- in-app and email notifications;
+- compliance dashboard: valid / expiring soon / expired.
+
+Documents concerned:
+
+- ten-year insurance;
+- professional liability insurance;
+- URSSAF certificates;
+- CACES;
+- employee certifications;
+- vehicle inspection documents;
+- regulatory certificates.
+
+### Priority 3 — Tender Application Folder Checker
+
+Objective:
+
+> Help construction companies prepare public tender application folders faster.
+
+Planned features:
+
+- tender response folder creation;
+- automatic required-document checklist;
+- presence / expiration / missing document checks;
+- completeness report;
+- future email sending with selected attachments.
+
+### Priority 4 — Situation / Certificate / Invoice Matching
+
+Objective:
+
+> Match work situations, payment certificates and invoices.
+
+Planned features:
+
+- matching by contract number and period;
+- amount comparison;
+- discrepancy alerts;
+- cumulative invoiced amount tracking versus contract amount.
+
+### Priority 5 — Retention Guarantee and Contract Overrun Alerts
+
+Planned features:
+
+- automatic J+365 alert after reception report detection to recover retention guarantee;
+- alert at 85% of contract amount to anticipate amendment;
+- blocking alert at 100% to avoid contract overrun.
+
+### Priority 6 — Automatic Payment Reminders
+
+Planned features:
+
+- paid / unpaid invoice tracking;
+- pre-filled client reminder generation;
+- J+30 reminder level 1;
+- J+45 reminder level 2;
+- potential late-payment interest calculation.
+
+Before this module, Brixa needs a simple UX to mark invoices as paid or unpaid.
+
+### Priority 7 — Worksite Management Dashboard
+
+Future worksite-level view:
+
+- contract amount;
+- cumulative invoiced amount;
+- remaining amount to invoice;
+- retention guarantee;
+- reception date;
+- missing or expired documents;
+- active alerts;
+- 3-month cash-flow forecast.
+
+### Product Polish / SaaS Readiness
+
+Near-term product polish:
+
+- forgot password flow;
+- fix account-creation message when an email already exists;
+- final onboarding UX improvements;
+- public demo preparation.
 
 ---
 
-## What I Learned
+## Security and Private Source Notice
 
-Building Brixa helped me work on problems that go beyond a tutorial project:
+This public repository does not contain:
 
-- designing a SaaS product around a real business workflow;
-- connecting AI / ML-oriented logic to a usable interface;
-- building a document pipeline instead of a standalone model;
-- dealing with OCR noise and imperfect real-world data;
-- combining business rules with machine learning-oriented classification;
-- implementing human validation for reliability;
-- structuring backend modules;
-- protecting user and company data;
-- thinking about deployment, subscriptions, security and product readiness;
-- iterating from field feedback with a domain expert.
+- production source code;
+- API keys;
+- Stripe keys;
+- database URLs;
+- Render secrets;
+- internal business rules;
+- private classification rules;
+- private model pipeline details;
+- internal prompts;
+- private customer data;
+- real uploaded documents;
+- sensitive implementation details.
 
-> AI becomes valuable when it is integrated into a workflow that real users can understand, correct and trust.
+The production code, business logic, classification rules, model pipeline and sensitive implementation details remain private.
+
+---
+
+## Business / Investor Notes
+
+Brixa targets a clear operational problem in the construction industry: administrative document management.
+
+Brixa is not just an AI file classifier.  
+It is a foundation for automating construction administration:
+
+```text
+document intake
+  ↓
+classification
+  ↓
+field extraction
+  ↓
+entity routing
+  ↓
+compliance tracking
+  ↓
+tender preparation
+  ↓
+financial matching
+  ↓
+cash recovery alerts
+```
+
+The email connection is the key “wow effect” because a large share of external administrative documents arrive by email.
+
+Brixa is positioned around:
+
+- administrative time savings;
+- fewer lost documents;
+- faster document search;
+- better compliance tracking;
+- better preparation for accounting;
+- faster tender application preparation;
+- alerts that may prevent financial losses;
+- future premium modules around compliance, tenders, reminders and financial matching.
+
+This public repository is not the product itself.  
+It is a transparent technical and product overview designed to show the seriousness of the build while keeping the implementation private.
 
 ---
 
@@ -440,6 +920,7 @@ What this project demonstrates:
 
 - ability to build beyond notebooks;
 - ability to connect backend, frontend and AI logic;
+- ability to reason from a real business workflow;
 - understanding of production constraints;
 - product thinking;
 - ability to work with real business problems;
@@ -451,114 +932,52 @@ The full source code is private, but the architecture, product logic and screens
 
 ---
 
-## Business / Investor Notes
+## Related Projects
 
-Brixa targets a clear operational problem in the construction industry: administrative document management.
+This project is part of a broader technical portfolio combining applied AI, SaaS, machine learning and quantitative research.
 
-The product is positioned around:
+### Quant ML Research Projects
 
-- time saved on document classification;
-- better access to invoices, certificates, quotes and worksite documents;
-- reduced document loss;
-- improved accounting preparation;
-- structured workflows for small and medium construction companies;
-- future expansion into invoicing, quotes, alerts and document Q&A.
+**Market-Neutral Quant ML Alpha Research**  
+Repository: [market-neutral-quant-ml-alpha-research](https://github.com/remy-rm511/market-neutral-quant-ml-alpha-research)
 
-This public repository is not the product itself. It is a transparent technical and product overview designed to show the seriousness of the build while keeping the implementation private.
+A research-grade Quant ML pipeline for cross-sectional residual alpha research, ETF ranking, portfolio construction, costs, OOS validation, advanced statistics, regime analysis and PCA / covariance diagnostics.
 
----
+**Nasdaq Quant ML Research**  
+Repository: [nasdaq-quant-ml-research](https://github.com/remy-rm511/nasdaq-quant-ml-research)
 
-## Related Machine Learning Background
+A long-only Nasdaq / QQQ directional ML research pipeline with feature engineering, XGBoost, walk-forward validation, realistic backtesting, fees, slippage, risk management, probability calibration, stress testing and trade-level bootstrap.
 
-My learning path is focused on Python, Machine Learning, Deep Learning and applied AI.
+### Other Machine Learning Projects
 
-Certifications include:
+**End-to-End Income Classification ML Pipeline**  
+Repository: [income-classification-ml-pipeline](https://github.com/remy-rm511/income-classification-ml-pipeline)
 
-- Machine Learning Specialization — DeepLearning.AI / Stanford Online, completed through Coursera;
-- Supervised Machine Learning: Regression and Classification — DeepLearning.AI / Stanford Online;
-- Advanced Learning Algorithms — DeepLearning.AI / Stanford Online;
-- Unsupervised Learning, Recommenders, Reinforcement Learning — DeepLearning.AI / Stanford Online;
-- Applied Machine Learning in Python — University of Michigan;
-- Structuring Machine Learning Projects — DeepLearning.AI;
-- AI For Everyone — DeepLearning.AI;
-- Scientific Computing with Python — freeCodeCamp;
-- Responsive Web Design — freeCodeCamp.
+A supervised ML pipeline with preprocessing, model comparison, XGBoost, ROC AUC / PR AUC evaluation, FastAPI prediction endpoint and Streamlit interface.
 
-This background supports the technical direction of Brixa: applied AI, document automation, ML-oriented classification and production-oriented software engineering.
+**Breast Cancer Diagnosis ML Pipeline**  
+Repository: [ml-breast-cancer-diagnosis](https://github.com/remy-rm511/ml-breast-cancer-diagnosis)
+
+A supervised Machine Learning pipeline using scikit-learn with preprocessing, model comparison, GridSearchCV, evaluation and model persistence.
 
 ---
 
-## Other Projects
+## What I Learned
 
-### End-to-End Income Classification ML Pipeline
+Building Brixa helped me work on problems that go beyond a tutorial project:
 
-A separate machine learning project focused on:
+- designing a SaaS product around a real business workflow;
+- connecting AI / ML-oriented logic to a usable interface;
+- building a document pipeline instead of a standalone model;
+- dealing with OCR noise and imperfect real-world data;
+- combining business rules with machine learning-oriented classification;
+- implementing human validation for reliability;
+- structuring backend modules;
+- protecting user and company data;
+- thinking about deployment, subscriptions, security and product readiness;
+- iterating from field feedback with a construction-domain expert.
 
-- classification pipeline;
-- imbalanced dataset handling;
-- preprocessing;
-- feature engineering;
-- model comparison;
-- XGBoost;
-- recall-oriented strategy;
-- ROC AUC / PR AUC evaluation;
-- FastAPI prediction endpoint;
-- Streamlit interface.
-
-Reported results:
-
-```text
-ROC AUC: 0.93
-PR AUC: 0.83
-Accuracy: 0.84
-```
-
-This project supports the ML side of my profile by showing a supervised learning pipeline with metrics, model comparison and API/interface packaging.
-
-### Nasdaq Quant ML Strategy Project
-
-A separate research project focused on:
-
-- financial time series;
-- feature engineering;
-- temporal train / validation / test split;
-- machine learning classification;
-- backtesting;
-- risk and robustness analysis.
-
-This project is still evolving. The goal is not to present a toy trading notebook, but to progressively build a more realistic ML research and backtesting workflow.
-
-### Early ML Projects
-
-Smaller early projects include:
-
-- ML Pipeline for Breast Cancer Diagnosis;
-- ML Pipeline for Fruit Classification.
-
-These are simpler learning projects and are not positioned as main portfolio projects, but they show progression before larger applied projects.
-
----
-
-## Why This Project Matters
-
-Brixa demonstrates more than basic coding ability.
-
-It combines:
-
-- real business problem analysis;
-- applied AI / ML thinking;
-- backend engineering;
-- frontend development;
-- document processing;
-- OCR;
-- security;
-- SaaS architecture;
-- product design;
-- deployment;
-- Stripe subscription flow;
-- user feedback and iteration.
-
-The goal is to build useful AI products that solve real operational problems.
+AI becomes valuable when it is integrated into a workflow that real users can understand, correct and trust.
 
 ---
 
@@ -582,42 +1001,15 @@ brixa-public-showcase/
       .gitkeep
 ```
 
-This public repository should not contain:
-
-- production source code;
-- API keys;
-- Stripe keys;
-- database URLs;
-- Render secrets;
-- internal business rules;
-- private customer data;
-- real uploaded documents;
-- sensitive implementation details.
-
----
-
-## Repository Notice
-
-This repository does **not** contain the full source code.
-
-The production code, business logic, classification rules, model pipeline and sensitive implementation details remain private.
-
-This public repository is intended for:
-
-- project presentation;
-- portfolio use;
-- recruiter review;
-- product communication;
-- technical overview.
-
 ---
 
 ## Author
 
-**Rémy MEYER**  
+Rémy MEYER
+
 Founder and lead developer of the Brixa technical project.
 
-Python developer oriented toward AI / Machine Learning, building end-to-end applied ML and SaaS products.
+Python developer oriented toward AI / Machine Learning, building end-to-end applied ML, SaaS and quantitative finance research projects.
 
 ---
 
